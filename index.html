@@ -824,75 +824,17 @@
     }
 
     /* RESPONSIVE — mobile 768px */
-    @media (max-width: 768px) {
-        .hero-desc {
-          background: rgba(6,8,15,0.6);
-          padding: 0.8rem 1rem;
-          backdrop-filter: blur(4px);
-        }
-      }
-      nav { padding: 0 1.25rem; }
-      .nav-links { display: none; }
-      .nav-burger { display: flex; }
+    @media (max-width: 900px) {
+  .photo-masonry { columns: 2; }
+}
 
-      .hero {
-        grid-template-columns: 1fr;
-        padding: 0; gap: 0;
-        min-height: 92svh;
-      }
-
-      .hero-left { padding: calc(var(--nav-h) + 2rem) 1.25rem 4rem; }
-      .hero-right { display: none; }
-      .hero-accent { display: none; }
-
-        .hero {
-          background-image: url('./images/TT1_5899.jpg');
-          background-size: cover;
-          background-position: center top;
-        }
-
-        .hero::after {
-          content: '';
-          position: absolute; inset: 0;
-          background: linear-gradient(
-            to bottom,
-            rgba(6,8,15,0.55) 0%,
-            rgba(6,8,15,0.45) 40%,
-            rgba(6,8,15,0.75) 75%,
-            rgba(6,8,15,0.97) 100%
-          );
-          z-index: 1;
-        }
-
-.hero-left { z-index: 2; }
-      .hero-eyebrow { font-size: 0.62rem; margin-bottom: 1rem; }
-      .hero-title { font-size: clamp(2.8rem, 12vw, 5rem); }
-      .hero-desc { font-size: 1rem; margin-top: 1.4rem; max-width: 100%; }
-      .hero-ctas { margin-top: 2rem; gap: 0.8rem; }
-      .btn { padding: 0.8rem 1.4rem; font-size: 0.68rem; }
-
-      section { padding: 3.5rem 1.25rem; }
-      .section-header { margin-bottom: 2rem; }
-      .video-grid { grid-template-columns: 1fr; gap: 1rem; }
-      .photo-masonry { columns: 2; column-gap: 0.75rem; }
-      .photo-item { margin-bottom: 0.75rem; }
-      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-      .about-portrait { max-width: 240px; }
-      .about-portrait::after { display: none; }
-      .about-text p { font-size: 0.83rem; }
-      .listen-grid { grid-template-columns: 1fr; }
-      footer { padding: 2rem 1.25rem; flex-direction: column; align-items: flex-start; }
-    
-
-    /* RESPONSIVE — small phones 480px */
-    @media (max-width: 768px) {
+@media (max-width: 768px) {
   nav { padding: 0 1.25rem; }
   .nav-links { display: none; }
   .nav-burger { display: flex; }
 
   .hero {
     grid-template-columns: 1fr;
-    padding: 0;
     min-height: 92svh;
     background-image: url('./images/TT1_5899.jpg');
     background-size: cover;
@@ -906,26 +848,43 @@
     z-index: 1;
   }
 
-  .hero-left { 
-    z-index: 2; 
-    padding: calc(var(--nav-h) + 2rem) 1.5rem 4rem;
-    justify-content: center;
-  }
-  
-  .hero-right, .hero-accent { display: none; }
-  
+  .hero-left { z-index: 2; padding: calc(var(--nav-h) + 2rem) 1.25rem 4rem; }
+  .hero-right { display: none; }
+  .hero-accent { display: none; }
+  .hero-eyebrow { font-size: 0.62rem; margin-bottom: 1rem; }
+  .hero-title { font-size: clamp(2.8rem, 12vw, 5rem); }
   .hero-desc {
     background: rgba(6,8,15,0.6);
-    padding: 1rem;
+    padding: 0.8rem 1rem;
     backdrop-filter: blur(4px);
     font-size: 1rem;
+    margin-top: 1.4rem;
     max-width: 100%;
   }
-
+  .hero-ctas { margin-top: 2rem; gap: 0.8rem; }
+  .btn { padding: 0.8rem 1.4rem; font-size: 0.68rem; }
+  section { padding: 3.5rem 1.25rem; }
+  .section-header { margin-bottom: 2rem; }
+  .video-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .photo-masonry { columns: 2; column-gap: 0.75rem; }
+  .photo-item { margin-bottom: 0.75rem; }
   .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .photo-masonry { columns: 2; }
+  .about-portrait { max-width: 240px; }
+  .about-portrait::after { display: none; }
+  .about-text p { font-size: 0.83rem; }
+  .listen-grid { grid-template-columns: 1fr; }
+  footer { padding: 2rem 1.25rem; flex-direction: column; align-items: flex-start; }
 }
-  </style>
+
+@media (max-width: 480px) {
+  .photo-masonry { columns: 1; }
+  .hero-title { font-size: clamp(2.6rem, 14vw, 3.8rem); }
+  .contact-email { font-size: 1.3rem; }
+  .hero-ctas { flex-direction: column; }
+  .btn { text-align: center; }
+  .marquee-item { font-size: 0.62rem; }
+}
+</style>
 </head>
 <body>
 
@@ -934,6 +893,7 @@
     <a href="#" class="nav-logo">Just Kieran</a>
     <ul class="nav-links">
       <li><a href="#watch">Watch</a></li>
+      <li><a href="#demo">Demo</a></li>
       <li><a href="#listen">Listen</a></li>
       <li><a href="#view">View</a></li>
       <li><a href="#about">About</a></li>
@@ -1063,6 +1023,34 @@
     </section>
   </div>
 
+  <!-- DEMO -->
+
+  <div class="section-outer">
+  <section id="demo">
+    <div class="section-header">
+      <span class="section-num">02a</span>
+      <h2 class="section-title">Sasanach — EP Demo</h2>
+      <span class="section-aside">Arts Council submission</span>
+    </div>
+    <p class="listen-intro">
+      Demo recordings submitted in support of an application to the Arts Council 
+      of Ireland Music Project Award, March 2026.
+    </p>
+    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+      <div class="listen-card">
+        <div class="listen-card-header">
+          <span class="listen-card-title">Track 1 — Title</span>
+          <span class="listen-card-tag">Demo</span>
+        </div>
+        <audio controls style="width: 100%; margin-top: 0.5rem;">
+          <source src="./audio/sasanach_demo.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- repeat for each track -->
+    </div>
+  </section>
+</div>
+
   <!-- LISTEN -->
   <div class="section-outer">
     <section id="listen">
@@ -1180,7 +1168,7 @@
             <strong>Just Kieran</strong> is a singer-songwriter and multi-instrumentalist from County Clare, Ireland, but with roots in London, England. His live sets weave together curated audio from sound archives, original compositions, traditional Irish folk, and vocals that are heavily influenced by the blues and soul.
           </p>
           <p>
-            As a solo artist, he has released two singles to date: <a href="https://open.spotify.com/track/1HeUqZih8T8rtYw1dUkolg?si=85a82125c7fe447a" target="_blank" class="about-link">Bedtime</a> and <a href="https://open.spotify.com/track/2gO9uz0y0oJCSPxeLjIsXE?si=86f397107b074506" target="_blank" class="about-link">If This Is A Man</a>. He is currently working on his debut EP, titled <strong>Sassanach</strong>. In his late teens, he was a member of the group <strong>Fionnuar</strong>, the winners of Gael Linn's <i>Siansa</i> competition for young traditional musicians. This garnered the group airtime on RTE radio and television, as well as a performance at Ireland's National Concert Hall. In the years since he has performed at internationally significant music festivals, such as Electric Picnic.
+            As a solo artist, he has released two singles to date: <a href="https://open.spotify.com/track/1HeUqZih8T8rtYw1dUkolg?si=85a82125c7fe447a" target="_blank" class="about-link">Bedtime</a> and <a href="https://open.spotify.com/track/2gO9uz0y0oJCSPxeLjIsXE?si=86f397107b074506" target="_blank" class="about-link">If This Is A Man</a>. He is currently working on his debut EP, titled <strong>Sasanach</strong>. In his late teens, he was a member of the group <strong>Fionnuar</strong>, the winners of Gael Linn's <i>Siansa</i> competition for young traditional musicians. This garnered the group airtime on RTE radio and television, as well as a performance at Ireland's National Concert Hall. In the years since he has performed at internationally significant music festivals, such as Electric Picnic.
           </p>
           <p>
             2026 has seen him launch <strong>The Blue Note Sessions</strong>, a live events series that brings the best songwriting talent from Ireland's rich live music scene to small venues along the west coast. The first Blue Note took place in <strong>Pot Duggan's, Ennistymon</strong> in February 2026, and saw Just Kieran take to the stage alongside <strong>Brian O'Brien</strong> and <strong>Barry Murphy</strong> of <strong>Hermitage Green</strong>.
@@ -1193,7 +1181,7 @@
             <span class="tag">Blues & Soul</span>
             <span class="tag">Folk</span>
             <span class="tag">Soulful Stories</span>
-            <span class="tag">Sassanach</span>
+            <span class="tag">Sasanach</span>
             <span class="tag">Blue Note Sessions</span>
           </div>
         </div>
